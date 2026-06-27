@@ -1,0 +1,503 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Home */
+.home {
+  width: 100%;
+  height: 100vh;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(../img-kartu/BackG5.jpg);
+  background-position: center;
+  background-size: cover;
+  padding-left: 8%;
+  padding-right: 8%;
+  box-sizing: border-box;
+}
+
+.menu-home {
+  height: 12%;
+  display: flex;
+  align-items: center;
+}
+
+.logo-rmk {
+  width: 200px;
+  cursor: pointer;
+}
+
+nav {
+  flex: 1;
+  text-align: right;
+}
+
+nav ul li {
+  list-style: none;
+  display: inline-block;
+  margin-left: 80px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 15px;
+  letter-spacing: 2px;
+}
+
+.home-judul {
+  display: flex;
+  height: 88%;
+  align-items: center;
+}
+
+.col {
+  flex-basis: 50%;
+}
+
+h1 {
+  color: white;
+  font-size: 45px;
+}
+
+p {
+  color: white;
+  font-size: 17px;
+  line-height: 25px;
+}
+
+button {
+  width: 150px;
+  color: white;
+  font-size: 17px;
+  padding: 12px 0;
+  background: #243e92;
+  border: 0;
+  border-radius: 20px;
+  outline: none;
+  margin-top: 30px;
+  transition: transform 0.5s;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: translateY(-15px);
+}
+
+.foto {
+  width: 230px;
+  height: 250px;
+  display: inline-block;
+  border-radius: 20px;
+  padding: 15px 25px;
+  box-sizing: border-box;
+  cursor: pointer;
+  margin: 10px 15px;
+  background-position: center;
+  background-size: cover;
+  transition: transform 0.5s;
+}
+
+.kartu1 {
+  background-image: url(../img-kartu/16323.jpg);
+}
+
+.kartu2 {
+  background-image: url(../img-kartu/BackG1.jpeg);
+}
+
+.kartu3 {
+  background-image: url(../img-kartu/Rmhku-2-0161.jpg);
+}
+
+.kartu4 {
+  background-image: url(../img-kartu/Rmhku-2-0259.jpg);
+}
+
+.foto:hover {
+  transform: translateY(-10px);
+}
+
+/* Katalog */
+.katalog {
+  display: flex;
+  padding: 100px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  text-align: center;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.5)), url(../img-kartu/Rmhku-2-0259.jpg);
+  background-size: 100%;
+}
+
+.katalog-geser {
+  max-width: 1100px;
+  margin: 0 80px 35px;
+  padding: 50px 10px;
+  overflow: hidden;
+}
+
+.katalog-list .katalog-item {
+  list-style: none;
+}
+
+.katalog-list .katalog-item .katalog-deskripsi {
+  user-select: none;
+  display: block;
+  background: rgba(0, 0, 0, 0.395);
+  padding: 15px;
+  border-radius: 15px;
+  text-decoration: none;
+  border: 3px solid transparent;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.05);
+  transition: 0.5s ease;
+}
+
+.katalog-list .katalog-item .katalog-deskripsi:active {
+  cursor: grabbing;
+}
+
+.katalog-list .katalog-item .katalog-deskripsi:hover {
+  border-color: #243e92;
+}
+
+.katalog-list .katalog-deskripsi .katalog-gambar {
+  width: 100%;
+  aspect-ratio: 16 / 16;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.katalog-list .katalog-deskripsi .badge {
+  color: white;
+  padding: 8px 16px;
+  font-size: 15px;
+  font-weight: 500;
+  margin: 10px 0 20px;
+  background: #243e92;
+  width: fit-content;
+  border-radius: 50px;
+}
+
+.katalog-list .katalog-deskripsi .badge.jardin.s {
+  color: white;
+  background: #243e92be;
+}
+
+.katalog-list .katalog-deskripsi .badge.jardin.e {
+  color: white;
+  background: #243e92be;
+}
+
+.katalog-list .katalog-deskripsi .badge.landmark {
+  color: white;
+  background: #243e92be;
+}
+
+.katalog-list .katalog-deskripsi .badge.villa {
+  color: white;
+  background: #243e92be;
+}
+
+.katalog-list .katalog-deskripsi .katalog-isi {
+  font-size: 15px;
+  color: #243e92;
+  font-weight: 700;
+}
+
+.katalog-geser .swiper-pagination-bullet {
+  height: 13px;
+  width: 13px;
+  opacity: 0.5;
+  background: #243e92be;
+}
+
+.katalog-geser .swiper-pagination-bullet-active {
+  opacity: 1;
+}
+
+@media screen and (max-width: 768px) {
+  .katalog-geser {
+    margin: 0 10px 25px;
+  }
+}
+
+/* Social Media Section */
+.sosmed {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #1a1a1a;
+  color: #fff;
+}
+
+.sosmed-konten {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  width: 100%;
+}
+
+.sosmed-deskripsi {
+  flex: 1;
+  padding: 50px;
+}
+
+.sosmed-deskripsi h1 {
+  font-size: 60px;
+  color: #fff;
+}
+
+.sosmed-deskripsi p {
+  font-size: 1rem;
+  color: white;
+  margin: 20px 0;
+}
+
+.sosmed-logo {
+  display: flex;
+  gap: 20px;
+}
+
+.sosmed-logo img {
+  width: 250px;
+  height: 250px;
+}
+
+.sosmed-foto {
+  flex: 1;
+  padding: 10px;
+}
+
+.sosmed-foto img {
+  max-width: 100%;
+  height: 750px;
+}
+
+/* Service */
+.service {
+  display: flex;
+  align-items: center;
+  justify-content: right;
+  padding: 50px 50px;
+  background-color: #e0e0e0;
+}
+
+.service-konten {
+  display: flex;
+  align-items: center;
+  max-width: 1200px;
+}
+
+.service-deskripsi {
+  flex: 1;
+  padding: 20px;
+}
+
+.service-deskripsi h1 {
+  font-size: 40px;
+  color: #333;
+}
+
+.service-deskripsi h2 {
+  font-size: 20px;
+  color: #666;
+}
+
+.service-deskripsi p {
+  font-size: 18px;
+  color: #777;
+  margin: 20px 0;
+}
+
+.service-deskripsi .service-tombol {
+  padding: 10px 20px;
+  background-color: #243e92da;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.service-logo {
+  flex: 1;
+}
+
+.service-logo img {
+  max-width: 45%;
+}
+
+/* OTA */
+.ota {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 20px;
+  background-color: #bbbbbb;
+  text-align: center;
+}
+
+.ota-konten {
+  max-width: 1200px;
+  width: 100%;
+}
+
+.ota-konten h1 {
+  font-size: 2rem;
+  color: black;
+  margin-bottom: 20px;
+}
+
+.ota-konten h1 span {
+  font-size: 2.5rem;
+  color: #007bff;
+}
+
+.ota-logo {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.ota-logo img {
+  max-width: 150px;
+  height: auto;
+}
+
+/* Maps */
+.maps {
+  width: 100%;
+  height: 50vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.maps iframe {
+  width: 90%;
+  height: 500px;
+}
+
+/* Footer */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  line-height: 1.5;
+}
+
+.footer-konten {
+  max-width: 1170px;
+  margin: auto;
+}
+
+.baris {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+ul {
+  list-style: none;
+}
+
+.footer {
+  background-color: #243e92;
+  padding: 15px;
+}
+
+.footer-col {
+  width: 25%;
+  padding: 0 15px;
+}
+
+.footer-col h4 {
+  font-size: 20px;
+  color: white;
+  text-transform: capitalize;
+  margin-bottom: 35px;
+  font-weight: 500;
+  position: relative;
+}
+
+.footer-col h4::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  background-color: rgba(0, 0, 0, 0.489);
+  height: 2px;
+  box-sizing: border-box;
+  width: 50px;
+}
+
+.footer ul li {
+  color: #bbbbbb;
+}
+
+.footer-col ul li:not(:last-child) {
+  margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+  font-size: 16px;
+  text-transform: capitalize;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 300;
+  color: #bbbbbb;
+  display: block;
+  transition: all 0.3s ease;
+}
+
+.footer-col ul li a:hover {
+  color: #ffffff;
+  padding-left: 10px;
+}
+
+.footer-col .footer-sosmed a {
+  display: inline-block;
+  height: 40px;
+  width: 40px;
+  background-color: rgba(255, 255, 255, 0.2);
+  margin-right: 10px;
+  margin: 0 10px 10px 0;
+  text-align: center;
+  line-height: 40px;
+  border-radius: 50%;
+  color: white;
+  transition: all 0.5s ease;
+}
+
+.footer-col .footer-sosmed a:hover {
+  color: #24262b;
+  background-color: white;
+}
+
+.footer-copyright {
+  position: relative;
+  padding: 3 0px;
+  width: 100%;
+  color: white;
+  text-align: center;
+}
+
+/* Footer Responsive */
+@media (max-width: 787px) {
+  .footer-col {
+    width: 50%;
+    margin-bottom: 30px;
+  }
+}
+@media (max-width: 574px) {
+  .footer-col {
+    width: 100%;
+  }
+}

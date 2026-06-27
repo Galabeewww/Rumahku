@@ -1,0 +1,411 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Home */
+.home {
+  width: 100%;
+  height: 100vh;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(../img-kartu/BackG5.jpg);
+  background-position: center;
+  background-size: cover;
+  padding-left: 8%;
+  padding-right: 8%;
+  box-sizing: border-box;
+}
+
+.menu-home {
+  height: 12%;
+  display: flex;
+  align-items: center;
+}
+
+.logo-rmk {
+  width: 200px;
+  cursor: pointer;
+}
+
+nav {
+  flex: 1;
+  text-align: right;
+}
+
+nav ul li {
+  list-style: none;
+  display: inline-block;
+  margin-left: 80px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 15px;
+  letter-spacing: 2px;
+}
+
+.home-judul {
+  display: flex;
+  height: 88%;
+  align-items: center;
+}
+
+.col {
+  flex-basis: 50%;
+}
+
+h1 {
+  color: white;
+  font-size: 45px;
+}
+
+p {
+  color: white;
+  font-size: 17px;
+  line-height: 25px;
+}
+
+button {
+  width: 150px;
+  color: white;
+  font-size: 17px;
+  padding: 12px 0;
+  background: #243e92;
+  border: 0;
+  border-radius: 20px;
+  outline: none;
+  margin-top: 30px;
+  transition: transform 0.5s;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: translateY(-15px);
+}
+
+.foto {
+  width: 230px;
+  height: 250px;
+  display: inline-block;
+  border-radius: 20px;
+  padding: 15px 25px;
+  box-sizing: border-box;
+  cursor: pointer;
+  margin: 10px 15px;
+  background-position: center;
+  background-size: cover;
+  transition: transform 0.5s;
+}
+
+.kartu1 {
+  background-image: url(../img-kartu/16323.jpg);
+}
+
+.kartu2 {
+  background-image: url(../img-kartu/BackG1.jpeg);
+}
+
+.kartu3 {
+  background-image: url(../img-kartu/Rmhku-2-0161.jpg);
+}
+
+.kartu4 {
+  background-image: url(../img-kartu/Rmhku-2-0259.jpg);
+}
+
+.foto:hover {
+  transform: translateY(-10px);
+}
+
+/* Katalog */
+.katalog {
+  display: flex;
+  padding: 100px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  text-align: center;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.5)), url(../img-kartu/Rmhku-2-0259.jpg);
+  background-size: 100%;
+}
+
+.katalog-geser {
+  max-width: 1100px;
+  margin: 0 80px 35px;
+  padding: 50px 10px;
+  overflow: hidden;
+}
+
+.katalog-list .katalog-item {
+  list-style: none;
+}
+
+.katalog-list .katalog-item .katalog-deskripsi {
+  user-select: none;
+  display: block;
+  background: rgba(255, 255, 255, 0.196);
+  padding: 15px;
+  border-radius: 15px;
+  text-decoration: none;
+  border: 3px solid transparent;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.05);
+  transition: 0.5s ease;
+}
+
+.katalog-list .katalog-item .katalog-deskripsi:active {
+  cursor: grabbing;
+}
+
+.katalog-list .katalog-item .katalog-deskripsi:hover {
+  border-color: #243e92;
+}
+
+.katalog-list .katalog-deskripsi .katalog-gambar {
+  width: 100%;
+  aspect-ratio: 16 / 16;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.katalog-list .katalog-deskripsi .badge {
+  color: white;
+  padding: 8px 16px;
+  font-size: 15px;
+  font-weight: 500;
+  margin: 10px 0 20px;
+  background: #243e92;
+  width: fit-content;
+  border-radius: 50px;
+}
+
+.katalog-list .katalog-deskripsi .katalog-isijardin.s {
+  color: white;
+  background: #243e92be;
+}
+
+.katalog-list .katalog-deskripsi .badge.jardin.e {
+  color: white;
+  background: #243e92be;
+}
+
+.katalog-list .katalog-deskripsi .badge.gateway {
+  color: white;
+  background: #243e92be;
+}
+
+.katalog-list .katalog-deskripsi .badge.landmark {
+  color: white;
+  background: #243e92be;
+}
+
+.katalog-list .katalog-deskripsi .badge.villa {
+  color: white;
+  background: #243e92be;
+}
+
+.katalog-list .katalog-deskripsi .katalog-isi {
+  font-size: 15px;
+  color: #243e92;
+  font-weight: 700;
+}
+
+.katalog-geser .swiper-pagination-bullet {
+  height: 13px;
+  width: 13px;
+  opacity: 0.5;
+  background: #243e92be;
+}
+
+.katalog-geser .swiper-pagination-bullet-active {
+  opacity: 1;
+}
+
+@media screen and (max-width: 768px) {
+  .katalog-geser {
+    margin: 0 10px 25px;
+  }
+}
+
+* {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  text-decoration: none;
+  transition: all 0.2s linear;
+  text-transform: capitalize;
+}
+
+html {
+  font-size: 62.5%;
+  overflow-x: hidden;
+}
+
+body {
+  background: #bbb;
+}
+
+.container {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 10px 20px;
+}
+
+.container .title {
+  font-size: 30px;
+  color: #243d92;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.container .products-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+  gap: 30px;
+}
+
+.container .products-container .product {
+  text-align: center;
+  padding: 30px 15px;
+  background: #fff;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+  border-radius: 10px;
+  transition: 0.7s ease;
+}
+
+.container .products-container .product:hover {
+  transform: translateY(-10px);
+  background-color: rgba(0, 0, 0, 0.412);
+}
+
+.container .products-container .product img {
+  height: 400px;
+}
+
+.container .products-container .product h3 {
+  padding: 10px;
+  font-size: 20px;
+  color: black;
+}
+
+.container .products-container .product:hover h3 {
+  color: #243d92;
+}
+
+.container .products-container .product .price {
+  font-size: 15px;
+  color: black;
+}
+
+.products-preview {
+  position: fixed;
+  top: 0;
+  left: 0;
+  min-height: 100vh;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+
+.products-preview .preview {
+  display: none;
+  padding: 15px;
+  text-align: center;
+  background: #fff;
+  position: relative;
+  width: 500px;
+  border-radius: 10px;
+}
+
+.products-preview .preview.active {
+  display: inline-block;
+}
+
+.products-preview .preview img {
+  height: 350px;
+  border-radius: 10px;
+}
+
+.products-preview .preview .fa-times {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  cursor: pointer;
+  color: red;
+  font-size: 40px;
+}
+
+.products-preview .preview h3 {
+  color: #243d92;
+  padding: 10px 0;
+  font-size: 25px;
+}
+
+.products-preview .preview p {
+  line-height: 1.5;
+  padding: 0;
+  font-size: 15px;
+  color: #777;
+}
+
+.products-preview .preview .price {
+  padding: 1rem 0;
+  font-size: 2.5rem;
+  color: red;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", Arial, sans-serif;
+}
+
+.products-preview .preview .buttons {
+  display: flex;
+}
+
+.products-preview .preview .buttons a {
+  flex: 1 1 16rem;
+  padding: 1rem;
+  font-size: 1.8rem;
+  color: #444;
+  border: 0.1rem solid #444;
+}
+
+.products-preview .preview .buttons a.cart {
+  background: #444;
+  color: #fff;
+}
+
+.products-preview .preview .buttons a.cart:hover {
+  background: #111;
+}
+
+.products-preview .preview .buttons a.buy:hover {
+  background: #444;
+  color: #fff;
+}
+
+@media (max-width: 991px) {
+  html {
+    font-size: 55%;
+  }
+}
+
+@media (max-width: 768px) {
+  .products-preview .preview img {
+    height: 25rem;
+  }
+}
+
+@media (max-width: 450px) {
+  html {
+    font-size: 50%;
+  }
+}
